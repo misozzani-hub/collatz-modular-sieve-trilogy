@@ -1,0 +1,11 @@
+name = "CollatzModularTrilogy"
+version = "0.1.0"
+keywords = ["math", "collatz", "number-theory"]
+defaultTargets = ["CollatzModular"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "CollatzModular"
