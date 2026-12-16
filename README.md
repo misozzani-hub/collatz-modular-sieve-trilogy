@@ -43,3 +43,4 @@ python verify_trilogy.py
 ## ✍️ Author & Citation
 
 **[Maite Illescas Sozzani]** (2026). *Collatz Modular Sieve & Diophantine Extinction Verification Suite*. GitHub / Zenodo.
+<a rel="me" href="https://mathstodon.xyz">Mathstodon</a>).
